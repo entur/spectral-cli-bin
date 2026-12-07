@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.0](https://github.com/entur/spectral-cli-bin/compare/v1.6.0...v1.7.0) (2026-12-07)
+
+
+### Features
+
+* **deps:** bump @yao-pkg/pkg ([#39](https://github.com/entur/spectral-cli-bin/issues/39)) ([54068d3](https://github.com/entur/spectral-cli-bin/commit/54068d3ac93150882a164bc4bf512fd3fcf9f89a))
+* **deps:** bump @yao-pkg/pkg ([#41](https://github.com/entur/spectral-cli-bin/issues/41)) ([9cf6135](https://github.com/entur/spectral-cli-bin/commit/9cf6135a4fd457dbeb199d490cf88a9f3f5a1a2e))
+
 ## [1.6.0](https://github.com/entur/spectral-cli-bin/compare/v1.5.0...v1.6.0) (2026-11-16)
 
 
